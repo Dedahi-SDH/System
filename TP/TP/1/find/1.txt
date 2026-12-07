@@ -1,0 +1,3 @@
+Tp Linux dans le fichier 1.txt
+Linux en maj
+linux en mini

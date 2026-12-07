@@ -1,0 +1,2 @@
+Linux est un  sys OS
+La commande grep recherche du texte
