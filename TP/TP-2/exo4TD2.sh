@@ -1,6 +1,12 @@
 
 #!/bin/bash
 
+# Vérifier si un argument a été fourni
+if [[ $# -eq 0 ]]; then
+    echo "Erreur : veuillez fournir un nom de fichier."
+    exit 1
+fi
+
 # Récupérer le nom du fichier passé en argument
 nom_fichier="$1"
 
